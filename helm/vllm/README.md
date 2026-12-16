@@ -6,7 +6,7 @@ A Helm chart for vLLM ClusterServingRuntimes (DGX Spark / Blackwell)
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Giant Swarm | <support@giantswarm.io> |  |
 
