@@ -1,3 +1,4 @@
 # Supports vllm>=0.29.0,<0.30.0: bump together with the base in Dockerfile.
-aleph-alpha-inference==1.0.0 \
-    --hash=sha256:5a0ca118e67924f10c4f9c04dd64bef117007a17dd820233a8841b9cb8d6f211
+aleph-alpha-inference==4.0.0 \
+    --hash=sha256:59d6a9993496315c265d0d791a789572d8364a4a402e10cbd2b7f31a53067cb6 \
+    --hash=sha256:ed231cb3738ba90d40adf4acf0c1f3b9d331f289935ca4baa95bbd22f5477cda
